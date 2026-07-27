@@ -57,3 +57,8 @@ It can instead be switched to Station (STA) mode to join your home WiFi — the 
 - Add PWM speed control instead of full-on/off motor driving
 - Add an onboard ultrasonic sensor for auto-braking, similar to the Arduino "Smart Braking" car in this account's other repos
 - Record video clips locally to an SD card in addition to live streaming
+
+## Author
+
+Hashibuzzaman Bhuiyan
+
