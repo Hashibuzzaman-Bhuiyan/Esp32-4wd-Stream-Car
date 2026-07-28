@@ -62,3 +62,8 @@ It can instead be switched to Station (STA) mode to join your home WiFi — the 
 
 Hashibuzzaman Bhuiyan
 
+
+## License
+
+This project is licensed under the [PolyForm Strict License 1.0.0](LICENSE) -- viewable for noncommercial/personal use, but redistribution and derivative works are not permitted.
+
